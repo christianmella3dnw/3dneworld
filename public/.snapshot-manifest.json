@@ -1,0 +1,74 @@
+{
+  "source": "https://3dneworld.com",
+  "createdAt": "2026-05-24T17:00:07.410Z",
+  "pages": {
+    "total": 246,
+    "selected": 246,
+    "failures": []
+  },
+  "assets": {
+    "downloaded": 2917,
+    "failures": [
+      {
+        "url": "https://3dneworld.com/descargas/makert145/t145-manual.pdf",
+        "outputPath": "descargas/makert145/t145-manual.pdf",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/descargas/makert145/t145-presentacion.pdf",
+        "outputPath": "descargas/makert145/t145-presentacion.pdf",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/uploads/2017/11/Zortrax-image-4-a11.png",
+        "outputPath": "wp-content/uploads/2017/11/Zortrax-image-4-a11.png",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/uploads/2015/06/Range_Vision_Brochure.pdf",
+        "outputPath": "wp-content/uploads/2015/06/Range_Vision_Brochure.pdf",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/plugins/wpforms-lite/assets/pro/images/times-solid-white.svg",
+        "outputPath": "wp-content/plugins/wpforms-lite/assets/pro/images/times-solid-white.svg",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/plugins/wpforms-lite/assets/pro/images/camera-rotate.svg",
+        "outputPath": "wp-content/plugins/wpforms-lite/assets/pro/images/camera-rotate.svg",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/plugins/wpforms-lite/assets/pro/images/cancel.svg",
+        "outputPath": "wp-content/plugins/wpforms-lite/assets/pro/images/cancel.svg",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/plugins/wpforms-lite/assets/pro/images/trash.svg",
+        "outputPath": "wp-content/plugins/wpforms-lite/assets/pro/images/trash.svg",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/plugins/wpforms-lite/assets/images/crop.svg",
+        "outputPath": "wp-content/plugins/wpforms-lite/assets/images/crop.svg",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/plugins/wpforms-lite/assets/pro/images/camera-video.svg",
+        "outputPath": "wp-content/plugins/wpforms-lite/assets/pro/images/camera-video.svg",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/plugins/wpforms-lite/assets/pro/images/camera.svg",
+        "outputPath": "wp-content/plugins/wpforms-lite/assets/pro/images/camera.svg",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://3dneworld.com/wp-content/plugins/wpforms-lite/assets/pro/images/crop.svg",
+        "outputPath": "wp-content/plugins/wpforms-lite/assets/pro/images/crop.svg",
+        "error": "HTTP 404"
+      }
+    ]
+  }
+}
