@@ -1,16 +1,5 @@
 {
   "assetOrigin": "https://assets.3dneworld.com",
   "maxPagesAssetBytes": 26214400,
-  "assets": [
-    {
-      "relativePath": "wp-content/uploads/2015/06/Brochure_Rangevision-Smart.pdf",
-      "publicUrl": "https://assets.3dneworld.com/wp-content/uploads/2015/06/Brochure_Rangevision-Smart.pdf",
-      "bytes": 27412296
-    },
-    {
-      "relativePath": "wp-content/uploads/2015/06/Brochure_Range_Vision.pdf",
-      "publicUrl": "https://assets.3dneworld.com/wp-content/uploads/2015/06/Brochure_Range_Vision.pdf",
-      "bytes": 79835619
-    }
-  ]
+  "assets": []
 }

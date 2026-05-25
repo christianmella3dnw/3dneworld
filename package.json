@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "snapshot": "node scripts/snapshot-site.mjs && node scripts/prepare-large-assets.mjs && node scripts/patch-contact-form.mjs",
+    "snapshot": "node scripts/snapshot-site.mjs && node scripts/remove-retired-downloads.mjs && node scripts/prepare-large-assets.mjs && node scripts/patch-contact-form.mjs",
     "build": "astro build",
     "dev": "astro dev --host 127.0.0.1"
   },
